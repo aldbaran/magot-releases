@@ -32,3 +32,7 @@ Au premier lancement, votre ordinateur affiche un avertissement : Magot n'est pa
 ## Les mises à jour
 
 Magot vérifie à chaque ouverture qu'une nouvelle version n'est pas sortie et vous la propose. Avant de l'installer, il copie vos données dans votre dossier de sauvegarde.
+
+## Licence
+
+Magot est gratuit, tous droits réservés : voir la [licence d'utilisation](LICENSE.md).
